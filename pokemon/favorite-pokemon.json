@@ -36,6 +36,12 @@
       "caught_date": "12/01/2018",
       "notes": "Caught in Pokémon GO."
     },
+   {
+      "id": 154,
+      "name": "Meganium",
+      "caught_date": "10/16/2025",
+      "notes": "Became my partner to begin my adventure in Lumiose City."
+    }, 
 	 {
       "id": 257,
       "name": "Blaziken",
