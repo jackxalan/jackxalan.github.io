@@ -270,6 +270,12 @@
       "caught_date": "",
       "notes": "From the forests of Kalos, Xerneas lured me back to the world of POKéMON."
     },
+    {
+      "id": 717,
+      "name": "Yveltal",
+      "caught_date": "",
+      "notes": "A gift from the Game Freaks."
+    },
 		{
       "id": 789,
       "name": "Nebby",
@@ -317,6 +323,12 @@
       "name": "Koraidon",
       "caught_date": "11/20/2022",
       "notes": "We met on a sandy beach near my Paldean home."
+    },
+    {
+      "id": 1008,
+      "name": "Miraidon",
+      "caught_date": "",
+      "notes": "A gift from the Game Freaks."
     }
   ]
 }
